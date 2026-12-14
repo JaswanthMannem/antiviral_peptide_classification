@@ -1,0 +1,3 @@
+Split,Samples,Accuracy,F1,ROC_AUC,MCC
+Original_90pct_Test,7909,0.9214,0.9249,0.9745,0.8435
+Strict_NonHomologous_Test,5485,0.9189,0.9183,0.9731,0.8396

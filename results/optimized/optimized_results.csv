@@ -1,0 +1,5 @@
+Model,Test_Split,CV_Acc_10Fold,Accuracy,Precision,Recall,F1,ROC_AUC,PR_AUC,MCC,Kappa,Time_s
+Optuna_Reg_LGBM,Original_90pct_Test,0.9659,0.969,0.9528,0.9884,0.9703,0.9945,0.9933,0.9386,0.938,11.43
+Optuna_Reg_LGBM,Strict_NonHomologous_Test,0.9659,0.9648,0.9434,0.986,0.9642,0.9932,0.9902,0.9305,0.9296,11.43
+Hybrid_Boosting_Ensemble,Original_90pct_Test,0.9667,0.9691,0.9507,0.9911,0.9705,0.9947,0.9936,0.9391,0.9382,32.57
+Hybrid_Boosting_Ensemble,Strict_NonHomologous_Test,0.9667,0.9648,0.9402,0.9898,0.9643,0.9937,0.9909,0.9309,0.9297,32.57

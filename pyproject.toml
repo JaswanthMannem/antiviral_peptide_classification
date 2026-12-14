@@ -1,0 +1,44 @@
+[project]
+name = "antiviral-peptide-classification"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "biopython>=1.88",
+    "catboost>=1.2.10",
+    "imbalanced-learn>=0.14.2",
+    "ipykernel>=7.4.0",
+    "jupyter>=1.1.1",
+    "lightgbm>=4.7.0",
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+    "optuna>=5.1.0",
+    "pandas>=3.1.2",
+    "plotly>=7.2.0",
+    "pyarrow>=26.0.1",
+    "scikit-learn>=1.10.0",
+    "scipy>=1.18.1",
+    "seaborn>=0.13.2",
+    "shap>=0.54.1",
+    "streamlit>=1.68.0",
+    "xgboost>=3.4.1",
+]
+[tool.avp.paths]
+raw_data_dir = "data/raw"
+processed_data_dir = "data/processed"
+baseline_results_dir = "results/baseline"
+optimized_results_dir = "results/optimized"
+presentation_dir = "results/presentation"
+
+[tool.avp.files]
+aac_train = "aactrainpos.csv"
+aac_test = "aactestpos.csv"
+paac_train = "paactrainpos.csv"
+paac_test = "paactestpos.csv"
+qso_train = "qostrainpos.csv"
+qso_test = "qostestpos.csv"
+fasta_train_pos = "train_positive.fasta"
+fasta_train_neg = "train_neg.fasta"
+fasta_test_pos = "test_positive.fasta"
+fasta_test_neg = "test_neg.fasta"
